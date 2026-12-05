@@ -1,8 +1,0 @@
-node_modules/
-.env
-playwright-report/
-test-results/
-reports/html/
-reports/results.json
-reports/results.xlsx
-logs/*.log
