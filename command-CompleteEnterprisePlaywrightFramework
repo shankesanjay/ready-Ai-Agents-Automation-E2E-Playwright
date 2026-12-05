@@ -1,0 +1,52 @@
+Task: Generate a Complete Enterprise Playwright Framework
+
+Act as a Senior Playwright Automation Architect.
+
+Build a complete, production-style Playwright automation framework using TypeScript and Page Object Model.
+
+Application: OrangeHRM demo
+URL: https://opensource-demo.orangehrmlive.com/
+Automation: Playwright + TypeScript
+IDE: VS Code
+Architecture: POM + Fixtures + Reusable Components
+
+Mandatory implementation
+
+1. Generate the complete project folder structure.
+2. Implement BasePage and individual page classes.
+3. Implement LoginPage and DashboardPage.
+4. Create reusable fixtures.
+5. Implement JSON and Excel test data readers.
+6. Implement environment configuration.
+7. Implement login, logout and dashboard tests.
+8. Implement reusable dropdown, table and file-upload methods.
+9. Implement screenshots on failure.
+10. Implement video and trace collection.
+11. Configure HTML, JSON and Excel reports.
+12. Implement centralized logging.
+13. Configure parallel execution and retries.
+14. Add TypeScript type checking.
+15. Add README with installation and execution instructions.
+
+Quality requirements
+
+* Use strong TypeScript typing.
+* Follow POM principles.
+* Avoid duplicate code.
+* Use reusable locators.
+* Avoid hardcoded credentials.
+* Use environment variables.
+* Avoid fixed waits.
+* Add meaningful assertions.
+* Handle errors correctly.
+* Validate every generated file.
+
+Execution requirements
+
+Do not stop after generating the folder structure.
+
+Create the actual source files, install dependencies, compile TypeScript, execute the tests, inspect failures and fix implementation issues.
+
+Do not overwrite existing project files without inspecting them first.
+
+At completion, provide the architecture, generated files, execution commands, test results and remaining limitations.

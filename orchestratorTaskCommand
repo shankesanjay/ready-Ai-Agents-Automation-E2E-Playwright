@@ -1,0 +1,33 @@
+Task01
+@QA Orchestrator
+
+Automate the login functionality of my application.
+
+Application URL: https://opensource-demo.orangehrmlive.com/
+create new folder HRMTestRegression and add files to this.
+use 2 mins time for each agent 
+Requirements:
+1. Verify valid login Username : Admin, Password : admin123
+2. Access Home page and write test scenarios and 10 test cases create folder and add test cases 
+3. Execute these 10 test cases 
+4. Generate Playwright TypeScript scripts.
+5. Follow Page Object Model.
+6. Execute approved test cases.
+7. Capture screenshots for failures.
+8. Generate allure execution report.
+
+Task01
+
+@QA Orchestrator
+
+Automate the login functionality of my application.
+complete this task in 4 minutes
+Application URL: https://opensource-demo.orangehrmlive.com/
+create new folder TestCases and add test cases  to this.
+use 1 mins time for each agent 
+Requirements:
+1. Verify valid login Username : Admin, Password : admin123
+2. Access Home page and write test scenarios for home page to click on each element like Admin, PIM, Leave
+3.we have 12 elements write test case for each elements
+4.after click verify one element from new window capture one element from new window and add in test cases
+5 create only one file with all CSS elements captured
