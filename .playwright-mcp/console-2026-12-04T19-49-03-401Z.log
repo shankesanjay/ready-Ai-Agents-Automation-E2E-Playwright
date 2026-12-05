@@ -1,0 +1,3 @@
+[    2320ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://marketplace.visualstudio.com/_public/_Bundling/Content?bundle=vss-bundle-basejs-vPcrQ8iaddQyhgDGDoge7LY310kHsSueegxc19GmHzEc=:3
+[   18537ms] [INFO] Launched external handler for 'vscode:extension/GitHub.copilot'. @ https://marketplace.visualstudio.com/items?itemName=GitHub.copilot:1
+[   56777ms] [INFO] Launched external handler for 'vscode:extension/GitHub.copilot'. @ https://marketplace.visualstudio.com/items?itemName=GitHub.copilot:1

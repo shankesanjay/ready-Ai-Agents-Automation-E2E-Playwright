@@ -1,0 +1,136 @@
+- generic [ref=f8e3]:
+  - generic:
+    - complementary [ref=f8e4]:
+      - navigation "Sidepanel" [ref=f8e5]:
+        - generic [ref=f8e6]:
+          - link [ref=f8e7] [cursor=pointer]:
+            - /url: https://www.orangehrm.com/
+            - img "client brand banner" [ref=f8e9]
+          - text: 
+        - generic [ref=f8e10]:
+          - generic [ref=f8e11]:
+            - generic [ref=f8e12]:
+              - textbox "Search" [ref=f8e15]
+              - button "" [ref=f8e16] [cursor=pointer]
+            - separator [ref=f8e18]
+          - list [ref=f8e19]:
+            - listitem [ref=f8e20]:
+              - link "Admin" [ref=f8e21] [cursor=pointer]:
+                - /url: /web/index.php/admin/viewAdminModule
+            - listitem [ref=f8e25]:
+              - link "PIM" [ref=f8e26] [cursor=pointer]:
+                - /url: /web/index.php/pim/viewPimModule
+            - listitem [ref=f8e41]:
+              - link "Leave" [ref=f8e42] [cursor=pointer]:
+                - /url: /web/index.php/leave/viewLeaveModule
+            - listitem [ref=f8e46]:
+              - link "Time" [ref=f8e47] [cursor=pointer]:
+                - /url: /web/index.php/time/viewTimeModule
+            - listitem [ref=f8e54]:
+              - link "Recruitment" [ref=f8e55] [cursor=pointer]:
+                - /url: /web/index.php/recruitment/viewRecruitmentModule
+            - listitem [ref=f8e62]:
+              - link "My Info" [ref=f8e63] [cursor=pointer]:
+                - /url: /web/index.php/pim/viewMyDetails
+            - listitem [ref=f8e70]:
+              - link "Performance" [ref=f8e71] [cursor=pointer]:
+                - /url: /web/index.php/performance/viewPerformanceModule
+            - listitem [ref=f8e80]:
+              - link "Dashboard" [ref=f8e81] [cursor=pointer]:
+                - /url: /web/index.php/dashboard/index
+            - listitem [ref=f8e85]:
+              - link "Directory" [ref=f8e86] [cursor=pointer]:
+                - /url: /web/index.php/directory/viewDirectory
+            - listitem [ref=f8e90]:
+              - link "Maintenance" [ref=f8e91] [cursor=pointer]:
+                - /url: /web/index.php/maintenance/viewMaintenanceModule
+            - listitem [ref=f8e96]:
+              - link "Claim" [ref=f8e97] [cursor=pointer]:
+                - /url: /web/index.php/claim/viewClaimModule
+            - listitem [ref=f8e105]:
+              - link "Buzz" [ref=f8e106] [cursor=pointer]:
+                - /url: /web/index.php/buzz/viewBuzz
+    - banner [ref=f8e110]:
+      - generic [ref=f8e111]:
+        - generic [ref=f8e112]:
+          - text: 
+          - heading "PIM" [level=6] [ref=f8e114]
+        - link [ref=f8e116]:
+          - /url: https://orangehrm.com/open-source/upgrade-to-advanced
+          - button "Upgrade" [ref=f8e117] [cursor=pointer]
+        - list [ref=f8e123]:
+          - listitem [ref=f8e124]:
+            - generic [ref=f8e125] [cursor=pointer]:
+              - img "profile picture" [ref=f8e126]
+              - paragraph [ref=f8e127]: "%&%/&%/&(/&/( 1232131"
+              - generic [ref=f8e128]: 
+      - navigation "Topbar Menu" [ref=f8e130]:
+        - list [ref=f8e131]:
+          - listitem [ref=f8e132] [cursor=pointer]:
+            - generic [ref=f8e133]:
+              - text: Configuration
+              - generic [ref=f8e134]: 
+          - listitem [ref=f8e135] [cursor=pointer]:
+            - link "Employee List" [ref=f8e136]:
+              - /url: "#"
+          - listitem [ref=f8e137] [cursor=pointer]:
+            - link "Add Employee" [ref=f8e138]:
+              - /url: "#"
+          - listitem [ref=f8e139] [cursor=pointer]:
+            - link "Reports" [ref=f8e140]:
+              - /url: "#"
+          - button "" [ref=f8e142] [cursor=pointer]
+  - generic [ref=f8e144]:
+    - generic [ref=f8e146]:
+      - generic [ref=f8e147]:
+        - generic [ref=f8e148]:
+          - heading "Employee Information" [level=5] [ref=f8e150]
+          - button "" [ref=f8e153] [cursor=pointer]
+        - separator [ref=f8e155]
+        - generic [ref=f8e157]:
+          - generic [ref=f8e159]:
+            - generic [ref=f8e161]:
+              - generic [ref=f8e162]: Employee Name
+              - textbox "Type for hints..." [ref=f8e167]
+            - generic [ref=f8e169]:
+              - generic [ref=f8e170]: Employee Id
+              - textbox [ref=f8e173]
+            - generic [ref=f8e175]:
+              - generic [ref=f8e176]: Employment Status
+              - generic [ref=f8e180] [cursor=pointer]:
+                - generic [ref=f8e181]: "-- Select --"
+                - generic [ref=f8e182]: 
+            - generic [ref=f8e185]:
+              - generic [ref=f8e186]: Include
+              - generic [ref=f8e190] [cursor=pointer]:
+                - generic [ref=f8e191]: Current Employees Only
+                - generic [ref=f8e192]: 
+            - generic [ref=f8e195]:
+              - generic [ref=f8e196]: Supervisor Name
+              - textbox "Type for hints..." [ref=f8e201]
+            - generic [ref=f8e203]:
+              - generic [ref=f8e204]: Job Title
+              - generic [ref=f8e208] [cursor=pointer]:
+                - generic [ref=f8e209]: "-- Select --"
+                - generic [ref=f8e210]: 
+            - generic [ref=f8e213]:
+              - generic [ref=f8e214]: Sub Unit
+              - generic [ref=f8e218] [cursor=pointer]:
+                - generic [ref=f8e219]: "-- Select --"
+                - generic [ref=f8e220]: 
+          - separator [ref=f8e222]
+          - generic [ref=f8e223]:
+            - button "Reset" [ref=f8e224] [cursor=pointer]
+            - button "Search" [ref=f8e225] [cursor=pointer]
+      - generic [ref=f8e226]:
+        - button " Add" [ref=f8e228] [cursor=pointer]:
+          - generic [ref=f8e229]: 
+          - text: Add
+        - table [ref=f8e231]
+    - generic [ref=f8e236]:
+      - paragraph [ref=f8e237]: OrangeHRM OS 5.9.1
+      - paragraph [ref=f8e238]:
+        - text: © 2005 - 2026
+        - link "OrangeHRM, Inc" [ref=f8e239] [cursor=pointer]:
+          - /url: http://www.orangehrm.com
+        - text: . All rights reserved.

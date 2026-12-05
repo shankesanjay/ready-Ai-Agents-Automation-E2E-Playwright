@@ -1,0 +1,18 @@
+{
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:report": "playwright show-report reports/html-report",
+    "test:hrm": "playwright test --config HRMTestRegression/playwright.config.ts",
+    "test:report:hrm": "playwright show-report HRMTestRegression/playwright-report",
+    "report:hrm": "allure generate HRMTestRegression/allure-results --output HRMTestRegression/allure-report --clean"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "allure": "3.33.0",
+    "allure-playwright": "^3.16.0",
+    "typescript": "^7.0.2"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "application": "Configurable login application",
+  "applicationUrlEnvironmentVariable": "APP_URL",
+  "validCredentialsEnvironmentVariables": [
+    "VALID_USERNAME",
+    "VALID_PASSWORD"
+  ],
+  "invalidCredentialsEnvironmentVariables": [
+    "INVALID_USERNAME",
+    "INVALID_PASSWORD",
+    "INVALID_PASSWORD_USERNAME"
+  ],
+  "dashboardUrlEnvironmentVariable": "DASHBOARD_URL",
+  "testCases": [
+    {
+      "id": "TC-LGN-001",
+      "scenario": "Valid login",
+      "preconditions": "A dedicated test account is available.",
+      "priority": "High"
+    },
+    {
+      "id": "TC-LGN-002",
+      "scenario": "Invalid username",
+      "preconditions": "Login page is reachable.",
+      "priority": "High"
+    },
+    {
+      "id": "TC-LGN-003",
+      "scenario": "Invalid password",
+      "preconditions": "Login page is reachable.",
+      "priority": "High"
+    },
+    {
+      "id": "TC-LGN-004",
+      "scenario": "Empty username and password",
+      "preconditions": "Login page is reachable.",
+      "priority": "High"
+    },
+    {
+      "id": "TC-LGN-005",
+      "scenario": "Successful navigation to dashboard",
+      "preconditions": "Valid test credentials and dashboard URL are configured.",
+      "priority": "High"
+    }
+  ]
+}

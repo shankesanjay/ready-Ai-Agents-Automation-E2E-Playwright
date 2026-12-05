@@ -1,0 +1,371 @@
+- generic [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#start-of-content"
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "Visual Studio logo Marketplace logo" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - img "Visual Studio logo" [ref=e6]
+        - generic "Marketplace logo" [ref=e7]: "| Marketplace"
+      - generic [ref=e8]:
+        - link "Sign in" [ref=e10] [cursor=pointer]:
+          - /url: https://app.vssps.visualstudio.com/_signin?realm=marketplace.visualstudio.com&reply_to=https%3A%2F%2Fmarketplace.visualstudio.com%2Fitems%3FitemName%3DGitHub.copilot&redirect=1&protocol=cookieless&context=eyJodCI6MywiaGlkIjoiMjY2M2IxM2YtNTBlMy1hNjU1LWExNTktMjJmNmY0NzI1ZmFiIiwicXMiOnt9LCJyciI6IiIsInZoIjoiIiwiY3YiOiIiLCJjcyI6IiJ90&lltid=3d3fb31c-5d60-4608-8d76-266282b46ad1&workflowId=marketplace&wt.mc_id=o~msft~marketplace~signIn#ctx=eyJTaWduSW5Db29raWVEb21haW5zIjpbImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSIsImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSJdfQ2
+        - search "search" [ref=e11]:
+          - textbox "search" [ref=e12]
+          - button "search" [ref=e13] [cursor=pointer]
+  - generic [ref=e16]:
+    - generic [ref=e18]:
+      - generic [ref=e19]:
+        - link "Visual Studio Code" [ref=e20] [cursor=pointer]:
+          - /url: /vscode
+        - text: ">"
+        - link "Programming Languages" [ref=e21] [cursor=pointer]:
+          - /url: /search?sortBy=Installs&category=Programming%20Languages&target=VSCode
+        - text: ">GitHub Copilot"
+      - generic [ref=e22]:
+        - text: New to Visual Studio Code?
+        - link "Get Visual Studio Code Now" [ref=e23] [cursor=pointer]:
+          - /url: https://go.microsoft.com/fwlink?linkid=846418&pub=GitHub&ext=copilot&utm_source=vsmp&utm_campaign=mpdetails
+          - text: Get it now.
+    - generic [ref=e26]:
+      - generic [ref=e28]:
+        - img "GitHub Copilot" [ref=e29]
+        - generic [ref=e30]:
+          - heading "GitHub Copilot" [level=1] [ref=e31]
+          - generic [ref=e33]:
+            - link "More from GitHub publisher" [ref=e35] [cursor=pointer]:
+              - /url: publishers/GitHub
+              - text: GitHub
+            - generic [ref=e37]:
+              - text:  
+              - link "github.com" [ref=e38] [cursor=pointer]:
+                - /url: https://github.com
+            - text: "|"
+            - generic [ref=e39]:
+              - generic [ref=e40]: 
+              - text: 75,003,790 installs
+            - 'link "Average rating: 4.1 out of 5. Navigate to user reviews." [ref=e41] [cursor=pointer]':
+              - /url: "#review-details"
+              - 'generic "Average rating: 4.1 out of 5" [ref=e42]':
+                - generic [ref=e43]: "|"
+                - generic [ref=e50]: (1060)
+            - text: "| Free Trial"
+          - generic [ref=e51]: Your AI pair programmer
+          - generic [ref=e192]:
+            - link "Install" [active] [ref=e266] [cursor=pointer]:
+              - /url: vscode:extension/GitHub.copilot
+            - link "Trouble Installing? " [ref=e199] [cursor=pointer]:
+              - /url: https://aka.ms/vscode_extn_install
+              - text: Trouble Installing?
+              - generic [ref=e200]: 
+      - generic [ref=e68]:
+        - generic [ref=e69]:
+          - button "Overview" [ref=e70] [cursor=pointer]
+          - button "Version History" [ref=e71] [cursor=pointer]
+          - button "Q & A" [ref=e72] [cursor=pointer]
+          - button "Rating & Review" [ref=e73] [cursor=pointer]
+        - generic [ref=e76]:
+          - generic [ref=e78]:
+            - heading "GitHub Copilot - Your AI peer programmer" [level=1] [ref=e79]
+            - paragraph [ref=e80]:
+              - strong [ref=e81]:
+                - link "GitHub Copilot" [ref=e82] [cursor=pointer]:
+                  - /url: https://code.visualstudio.com/docs/copilot/overview
+              - text: is an AI peer programming tool that helps you write code faster and smarter.
+            - paragraph [ref=e83]: GitHub Copilot adapts to your unique needs allowing you to select the best model for your project, customize chat responses with custom instructions, and utilize agent mode for AI-powered, seamlessly integrated peer programming sessions.
+            - paragraph [ref=e84]:
+              - strong [ref=e85]:
+                - text: Sign up for
+                - link "GitHub Copilot Free" [ref=e86] [cursor=pointer]:
+                  - /url: https://github.com/settings/copilot?utm_source=vscode-completions-readme&utm_medium=first&utm_campaign=2025mar-em-MSFT-signup
+                - text: "!"
+            - paragraph [ref=e87]:
+              - img "Working with GitHub Copilot agent mode to make edits to code in your workspace" [ref=e88]
+            - paragraph [ref=e89]: "When you install Copilot in Visual Studio Code, you get two extensions:"
+            - list [ref=e90]:
+              - listitem [ref=e91]:
+                - strong [ref=e92]:
+                  - link "GitHub Copilot" [ref=e93] [cursor=pointer]:
+                    - /url: https://marketplace.visualstudio.com/items?itemName=GitHub.copilot
+                - text: (this extension) - Provides inline coding suggestions as you type.
+              - listitem [ref=e94]:
+                - strong [ref=e95]:
+                  - link "GitHub Copilot Chat" [ref=e96] [cursor=pointer]:
+                    - /url: https://marketplace.visualstudio.com/items?itemName=GitHub.copilot-chat
+                - text: "- A companion extension that provides conversational AI assistance."
+            - heading "Getting access to GitHub Copilot" [level=2] [ref=e97]
+            - paragraph [ref=e98]:
+              - text: Sign up for
+              - link "GitHub Copilot Free" [ref=e99] [cursor=pointer]:
+                - /url: https://github.com/settings/copilot?utm_source=vscode-completions-readme&utm_medium=second&utm_campaign=2025mar-em-MSFT-signup
+              - text: ", or request access from your enterprise admin."
+            - paragraph [ref=e100]:
+              - text: To access GitHub Copilot, an active GitHub Copilot subscription is required. You can read more about our business and individual offerings at
+              - link "github.com/features/copilot" [ref=e101] [cursor=pointer]:
+                - /url: https://github.com/features/copilot?utm_source=vscode-completions-readme&utm_medium=readme&utm_campaign=2025mar-em-MSFT-signup
+              - text: .
+            - heading "AI-powered coding sessions" [level=2] [ref=e102]
+            - paragraph [ref=e103]:
+              - strong [ref=e104]: Start an AI-powered coding session tailored to your workflow
+              - text: . Copilot Edits allows you to quickly iterate on code changes directly in the editor, across multiple files using natural language. For a more autonomous peer programmer experience,
+              - link "agent mode" [ref=e105] [cursor=pointer]:
+                - /url: https://aka.ms/vscode-copilot-agent
+              - text: performs multi-step coding tasks at your command. It automatically handles compile and lint errors, monitors terminal and test output, and iterates until the task is complete.
+              - link "Edit mode" [ref=e106] [cursor=pointer]:
+                - /url: https://aka.ms/vscode-copilot-edit
+              - text: offers a conversational, step-by-step coding experience. Engage in multi-turn chat conversations while Copilot applies edits directly to your codebase, allowing you to review changes in context and maintain full control.
+            - paragraph [ref=e107]:
+              - img "Agent mode in Copilot Chat creating a new Vue application" [ref=e108]
+            - heading "Code suggestions in the editor" [level=2] [ref=e109]
+            - paragraph [ref=e110]:
+              - strong [ref=e111]: Automatically receive code suggestions in the editor
+              - text: from
+              - link "completions" [ref=e112] [cursor=pointer]:
+                - /url: https://aka.ms/vscode-completions
+              - text: and
+              - link "Next Edit Suggestions" [ref=e113] [cursor=pointer]:
+                - /url: https://aka.ms/vscode-nes
+              - text: to help you write code faster. Code completions provide suggestions at the current location, tailored to your coding style and your existing code. Copilot Next Edit Suggestions (Copilot NES) takes it a step further and predicts what and where your next logical code change will be. Use the Tab key to navigate and accept changes in quick succession.
+            - paragraph [ref=e114]:
+              - img "Copilot Next Edit Suggestions" [ref=e115]
+            - heading "Ask and learn about your code with chat" [level=2] [ref=e116]
+            - paragraph [ref=e117]:
+              - strong [ref=e118]: Ask Copilot for help with any task or question
+              - text: in the
+              - link "Chat view" [ref=e119] [cursor=pointer]:
+                - /url: https://aka.ms/vscode-chat
+              - text: ", bringing in code from your current files. Rather than giving you a generic answer, it can give answers that are relevant for your codebase using information provided by"
+              - link "participants" [ref=e120] [cursor=pointer]:
+                - /url: https://aka.ms/vscode-chat-participants
+              - text: ","
+              - link "variables" [ref=e121] [cursor=pointer]:
+                - /url: https://aka.ms/vscode-chat-variables
+              - text: ", and"
+              - link "slash commands" [ref=e122] [cursor=pointer]:
+                - /url: https://aka.ms/vscode-chat-commands
+              - text: .
+            - paragraph [ref=e123]:
+              - img "Using the workspace chat participant" [ref=e124]
+            - paragraph [ref=e125]:
+              - strong [ref=e126]: Apply Copilot's AI suggestions directly to your code
+              - text: using
+              - link "Inline chat" [ref=e127] [cursor=pointer]:
+                - /url: https://aka.ms/vscode-inline-chat
+              - text: ", staying in the flow. Need help with refactoring a method, adding error handling, or explaining a complex algorithm - just launch Copilot in the editor!"
+            - paragraph [ref=e128]:
+              - img "Inline chat in VS Code" [ref=e129]
+            - heading "Supported languages and frameworks" [level=3] [ref=e130]
+            - paragraph [ref=e131]: GitHub Copilot works on any language, including Java, PHP, Python, JavaScript, Ruby, Go, C#, or C++. Because it’s been trained on languages in public repositories, it works for most popular languages, libraries and frameworks.
+            - heading "Version compatibility" [level=3] [ref=e132]
+            - paragraph [ref=e133]: As Copilot Chat releases in lockstep with VS Code due to its deep UI integration, every new version of Copilot Chat is only compatible with the latest and newest release of VS Code. This means that if you are using an older version of VS Code, you will not be able to use the latest Copilot Chat.
+            - paragraph [ref=e134]: Only the latest Copilot Chat versions will use the latest models provided by the Copilot service, as even minor model upgrades require prompt changes and fixes in the extension. An older version of Copilot Chat will still use the latest version of Copilot completions.
+            - heading "Privacy and preview terms" [level=3] [ref=e135]
+            - paragraph [ref=e136]:
+              - text: By using Copilot Chat you agree to
+              - link "GitHub Copilot chat preview terms" [ref=e137] [cursor=pointer]:
+                - /url: https://docs.github.com/en/early-access/copilot/github-copilot-chat-technical-preview-license-terms
+              - text: . Review the
+              - link "transparency note" [ref=e138] [cursor=pointer]:
+                - /url: https://aka.ms/CopilotChatTransparencyNote
+              - text: to understand about usage, limitations and ways to improve Copilot Chat during the technical preview.
+            - paragraph [ref=e139]:
+              - text: Your code is yours. We follow responsible practices in accordance with our
+              - link "Privacy Statement" [ref=e140] [cursor=pointer]:
+                - /url: https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement
+              - text: to ensure that your code snippets will not be used as suggested code for other users of GitHub Copilot.
+            - paragraph [ref=e141]: To get the latest security fixes, please use the latest version of the Copilot extension and VS Code.
+            - heading "Resources & next steps" [level=3] [ref=e142]
+            - list [ref=e143]:
+              - listitem [ref=e144]:
+                - strong [ref=e145]:
+                  - text: Sign up for
+                  - link "GitHub Copilot Free" [ref=e146] [cursor=pointer]:
+                    - /url: https://github.com/settings/copilot?utm_source=vscode-completions-readme&utm_medium=third&utm_campaign=2025mar-em-MSFT-signup
+                - list [ref=e147]:
+                  - listitem [ref=e148]:
+                    - text: If you're using Copilot for your business, check out
+                    - link "Copilot Business" [ref=e149] [cursor=pointer]:
+                      - /url: https://docs.github.com/en/copilot/copilot-business/about-github-copilot-business
+                    - text: and
+                    - link "Copilot Enterprise" [ref=e150] [cursor=pointer]:
+                      - /url: https://docs.github.com/en/copilot/github-copilot-enterprise/overview/about-github-copilot-enterprise
+              - listitem [ref=e151]:
+                - strong [ref=e152]:
+                  - link "Get started with Copilot in VS Code tutorial" [ref=e153] [cursor=pointer]:
+                    - /url: https://code.visualstudio.com/docs/copilot/getting-started
+              - listitem [ref=e154]:
+                - strong [ref=e155]:
+                  - link "Copilot Chat quickstart video" [ref=e156] [cursor=pointer]:
+                    - /url: https://www.youtube.com/watch?v=3surPGP7_4o
+                - text: to learn Copilot Chat in less than 4 minutes
+              - listitem [ref=e157]:
+                - strong [ref=e158]:
+                  - link "VS Code Copilot Series on YouTube" [ref=e159] [cursor=pointer]:
+                    - /url: https://www.youtube.com/playlist?list=PLj6YeMhvp2S5_hvBl2SE-7YCHYlLQ0bPt
+              - listitem [ref=e160]:
+                - strong [ref=e161]:
+                  - link "FAQ" [ref=e162] [cursor=pointer]:
+                    - /url: https://code.visualstudio.com/docs/copilot/faq
+              - listitem [ref=e163]:
+                - strong [ref=e164]:
+                  - link "Feedback" [ref=e165] [cursor=pointer]:
+                    - /url: https://github.com/microsoft/vscode/issues
+                - text: ": We'd love to get your help in making GitHub Copilot better!"
+          - complementary [ref=e166]:
+            - generic [ref=e201]:
+              - generic [ref=e203]:
+                - generic [ref=e204]:
+                  - heading "Categories" [level=3] [ref=e205]
+                  - group [ref=e206]:
+                    - link "Programming Languages Category Click to search for more extensions having the Programming Languages Category" [ref=e207] [cursor=pointer]:
+                      - /url: /search?sortBy=Installs&category=Programming%20Languages&target=VSCode
+                      - text: Programming Languages
+                    - link "Machine Learning Category Click to search for more extensions having the Machine Learning Category" [ref=e208] [cursor=pointer]:
+                      - /url: /search?sortBy=Installs&category=Machine%20Learning&target=VSCode
+                      - text: Machine Learning
+                    - link "AI Category Click to search for more extensions having the AI Category" [ref=e209] [cursor=pointer]:
+                      - /url: /search?sortBy=Installs&category=AI&target=VSCode
+                      - text: AI
+                    - link "Chat Category Click to search for more extensions having the Chat Category" [ref=e210] [cursor=pointer]:
+                      - /url: /search?sortBy=Installs&category=Chat&target=VSCode
+                      - text: Chat
+                - generic [ref=e211]:
+                  - heading "Tags" [level=3] [ref=e212]
+                  - group [ref=e213]:
+                    - link "ai Tag Click to search for more extensions having the ai Tag" [ref=e214] [cursor=pointer]:
+                      - /url: /search?term=tag%3Aai&target=VSCode
+                      - text: ai
+                    - link "autocomplete Tag Click to search for more extensions having the autocomplete Tag" [ref=e215] [cursor=pointer]:
+                      - /url: /search?term=tag%3Aautocomplete&target=VSCode
+                      - text: autocomplete
+                    - link "c# Tag Click to search for more extensions having the c# Tag" [ref=e216] [cursor=pointer]:
+                      - /url: /search?term=tag%3Ac%23&target=VSCode
+                      - text: c#
+                    - link "c++ Tag Click to search for more extensions having the c++ Tag" [ref=e217] [cursor=pointer]:
+                      - /url: /search?term=tag%3Ac%2B%2B&target=VSCode
+                      - text: c++
+                    - link "code-referencing Tag Click to search for more extensions having the code-referencing Tag" [ref=e218] [cursor=pointer]:
+                      - /url: /search?term=tag%3Acode-referencing&target=VSCode
+                      - text: code-referencing
+                    - link "codex Tag Click to search for more extensions having the codex Tag" [ref=e219] [cursor=pointer]:
+                      - /url: /search?term=tag%3Acodex&target=VSCode
+                      - text: codex
+                    - link "co-pilot Tag Click to search for more extensions having the co-pilot Tag" [ref=e220] [cursor=pointer]:
+                      - /url: /search?term=tag%3Aco-pilot&target=VSCode
+                      - text: co-pilot
+                    - link "documentation Tag Click to search for more extensions having the documentation Tag" [ref=e221] [cursor=pointer]:
+                      - /url: /search?term=tag%3Adocumentation&target=VSCode
+                      - text: documentation
+                    - link "go Tag Click to search for more extensions having the go Tag" [ref=e222] [cursor=pointer]:
+                      - /url: /search?term=tag%3Ago&target=VSCode
+                      - text: go
+                    - link "golang Tag Click to search for more extensions having the golang Tag" [ref=e223] [cursor=pointer]:
+                      - /url: /search?term=tag%3Agolang&target=VSCode
+                      - text: golang
+                    - link "intellisense Tag Click to search for more extensions having the intellisense Tag" [ref=e224] [cursor=pointer]:
+                      - /url: /search?term=tag%3Aintellisense&target=VSCode
+                      - text: intellisense
+                    - link "java Tag Click to search for more extensions having the java Tag" [ref=e225] [cursor=pointer]:
+                      - /url: /search?term=tag%3Ajava&target=VSCode
+                      - text: java
+                    - link "javascript Tag Click to search for more extensions having the javascript Tag" [ref=e226] [cursor=pointer]:
+                      - /url: /search?term=tag%3Ajavascript&target=VSCode
+                      - text: javascript
+                    - link "keybindings Tag Click to search for more extensions having the keybindings Tag" [ref=e227] [cursor=pointer]:
+                      - /url: /search?term=tag%3Akeybindings&target=VSCode
+                      - text: keybindings
+                    - link "kotlin Tag Click to search for more extensions having the kotlin Tag" [ref=e228] [cursor=pointer]:
+                      - /url: /search?term=tag%3Akotlin&target=VSCode
+                      - text: kotlin
+                    - link "openai Tag Click to search for more extensions having the openai Tag" [ref=e229] [cursor=pointer]:
+                      - /url: /search?term=tag%3Aopenai&target=VSCode
+                      - text: openai
+                    - link "php Tag Click to search for more extensions having the php Tag" [ref=e230] [cursor=pointer]:
+                      - /url: /search?term=tag%3Aphp&target=VSCode
+                      - text: php
+                    - link "pilot Tag Click to search for more extensions having the pilot Tag" [ref=e231] [cursor=pointer]:
+                      - /url: /search?term=tag%3Apilot&target=VSCode
+                      - text: pilot
+                    - link "python Tag Click to search for more extensions having the python Tag" [ref=e232] [cursor=pointer]:
+                      - /url: /search?term=tag%3Apython&target=VSCode
+                      - text: python
+                    - link "refactor Tag Click to search for more extensions having the refactor Tag" [ref=e233] [cursor=pointer]:
+                      - /url: /search?term=tag%3Arefactor&target=VSCode
+                      - text: refactor
+                    - link "ruby Tag Click to search for more extensions having the ruby Tag" [ref=e234] [cursor=pointer]:
+                      - /url: /search?term=tag%3Aruby&target=VSCode
+                      - text: ruby
+                    - link "snippets Tag Click to search for more extensions having the snippets Tag" [ref=e235] [cursor=pointer]:
+                      - /url: /search?term=tag%3Asnippets&target=VSCode
+                      - text: snippets
+                    - link "typescript Tag Click to search for more extensions having the typescript Tag" [ref=e236] [cursor=pointer]:
+                      - /url: /search?term=tag%3Atypescript&target=VSCode
+                      - text: typescript
+              - generic [ref=e237]:
+                - heading "Works with" [level=3] [ref=e238]
+                - generic [ref=e239]: Universal, Web
+              - generic [ref=e241]:
+                - heading "Resources" [level=3] [ref=e242]
+                - list [ref=e243]:
+                  - listitem [ref=e244]:
+                    - link "Issues" [ref=e245] [cursor=pointer]:
+                      - /url: https://github.com/microsoft/vscode/issues
+                  - listitem [ref=e246]:
+                    - link "Homepage" [ref=e247] [cursor=pointer]:
+                      - /url: https://github.com/features/copilot?editor=vscode
+                  - listitem [ref=e248]:
+                    - link "License" [ref=e249] [cursor=pointer]:
+                      - /url: https://marketplace.visualstudio.com/items/GitHub.copilot/license
+              - generic [ref=e250]:
+                - heading "More Info" [level=3] [ref=e251]
+                - generic [ref=e252]:
+                  - text: Version
+                  - definition [ref=e253]: 1.388.0
+                  - text: Released on
+                  - definition [ref=e254]: 6/29/2021, 7:56:17 PM
+                  - text: Last updated
+                  - definition [ref=e255]:
+                    - generic [ref=e256]: 10/24/2025, 10:55:13 PM
+                  - text: Publisher
+                  - definition [ref=e257]: GitHub
+                  - text: Unique Identifier
+                  - definition [ref=e258]: GitHub.copilot
+                  - text: Report
+                  - definition [ref=e259]:
+                    - link "Report a concern" [ref=e260] [cursor=pointer]:
+                      - /url: mailto:vsmarketplace@microsoft.com?subject=Report%20abuse%20-%20GitHub.copilot&Body=https://marketplace.visualstudio.com/items?itemName=GitHub.copilot%0D%0A%3Cplease%20provide%20a%20brief%20description%20of%20the%20issue%3E
+                - generic [ref=e262]:
+                  - link "share extension on twitter" [ref=e263] [cursor=pointer]:
+                    - /url: https://www.twitter.com/home?status=Just%20discovered%20this%20on%20the%20%23VSMarketplace%3A%20https%3A%2F%2Fmarketplace.visualstudio.com%2Fitems%3FitemName%3DGitHub.copilot
+                  - link "share extension on facebook" [ref=e264] [cursor=pointer]:
+                    - /url: https://www.facebook.com/sharer/sharer.php?u=https://marketplace.visualstudio.com/items?itemName=GitHub.copilot
+                  - link "share extension on email" [ref=e265] [cursor=pointer]:
+                    - /url: mailto:?subject=Check%20out%20-%20GitHub%20Copilot%20for%20Visual%20Studio%20Code&Body=Hi%2C%20Just%20discovered%20this%20extension%20on%20the%20%23VSMarketplace%20that%20may%20be%20of%20interest%20to%20you.%20Check%20it%20out%20%40%20https%3A%2F%2Fmarketplace.visualstudio.com%2Fitems%3FitemName%3DGitHub.copilot%20%21
+    - contentinfo [ref=e170]:
+      - contentinfo [ref=e171]:
+        - generic [ref=e172]:
+          - list [ref=e175]:
+            - listitem [ref=e176]:
+              - link "Contact us" [ref=e177] [cursor=pointer]:
+                - /url: https://www.visualstudio.com/support/support-overview-vs
+            - listitem [ref=e178]:
+              - link "Jobs" [ref=e179] [cursor=pointer]:
+                - /url: https://careers.microsoft.com/
+            - listitem [ref=e180]:
+              - link "Privacy" [ref=e181] [cursor=pointer]:
+                - /url: https://go.microsoft.com/fwlink/?LinkID=521839
+            - listitem [ref=e182]:
+              - link "Terms of use" [ref=e183] [cursor=pointer]:
+                - /url: https://aka.ms/vsmarketplace-ToU
+            - listitem [ref=e184]:
+              - link "Trademarks" [ref=e185] [cursor=pointer]:
+                - /url: https://www.microsoft.com/trademarks
+            - listitem [ref=e186]:
+              - link "Your Privacy Choices" [ref=e187] [cursor=pointer]:
+                - /url: https://aka.ms/YourCaliforniaPrivacyChoices
+            - listitem [ref=e188]:
+              - link "Consumer Health Privacy" [ref=e189] [cursor=pointer]:
+                - /url: https://go.microsoft.com/fwlink/?linkid=2259814
+          - generic [ref=e190]:
+            - text: © 2026 Microsoft
+            - generic "Microsoft" [ref=e191]
